@@ -32,3 +32,12 @@ This happens because your .csv file is empty or missing a column that was suppos
 
 
 Either way, you need to open your .csv file and check how many columns there are. Remember to start counting at zero. The first column is column 0, the second is column 1, the third is 2 etc. 
+
+
+## FileNotFoundError: [Errno 2] No such file or directory: 'whatever.csv'
+
+It's exactly as it says. Either
+
+1) You forgot to put your python code (.py file) into the same folder as the .csv file.
+
+2) You have changed the name of your .csv file and have forgotten to update the code replacing the old with the new file name.
