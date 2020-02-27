@@ -1,1 +1,1 @@
-Welcome to the handycode wiki!
+Pasted errors and potential fixes.
