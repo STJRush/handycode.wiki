@@ -22,7 +22,7 @@ f = open(path, "w", newline = '')
 You are most likely missing **newline = ''**
 
 
-IndexError: list index out of range
+## IndexError: list index out of range
 
 This happens because python is trying to edit a column 3 of your .csv file when you file only has a column 1 and 2.
 
