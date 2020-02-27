@@ -43,7 +43,7 @@ It's exactly as it says. Either
 2) You have changed the name of your .csv file and have forgotten to update the code replacing the old with the new file name.
 
 
-##ValueError: invalid literal for int() with base 10: ''
+## ValueError: invalid literal for int() with base 10: ''
 
 Your .csv file has a space in the column and python expected everything to be integers. The space is represented by ''
 
@@ -58,7 +58,7 @@ add this:
 header = next(reader)
 
 
-##ValueError: invalid literal for int() with base 10: 'SOME WORD'
+## ValueError: invalid literal for int() with base 10: 'SOME WORD'
 
 Your .csv file has a WORD or HEADING in the column and python expected everything to be integers. It doesn't like 'SOME WORD'. 
 
@@ -70,7 +70,7 @@ reader = csv.reader(f)
 add this:
 header = next(reader)
 
-##ValueError: invalid literal for int() with base 10: '1.2'   (or some decimal)
+## ValueError: invalid literal for int() with base 10: '1.2'   (or some decimal)
 
 Your .csv file has a decimal in the column and python expected everything to be integers (eg. 1,2,3) without any decimal point. It doesn't like floats (eg. 1.0, 2.0, 3.0). 
 
