@@ -2,12 +2,18 @@
 
 eg.
 
-THIS :(        Instead of this
-1,2,3          1,2,3
-               4,3,4
-4,3,4          4,2,3
 
-4,2,3
+    `1,2,3`
+                        
+    `4,3,4`         
+
+    `4,2,3`
+
+instead of 
+
+    `1,2,3`                        
+    `4,3,4`         
+    `4,2,3`
 
 This problem is caused by a problem in this line:
 
