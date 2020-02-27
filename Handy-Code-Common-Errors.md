@@ -1,1 +1,0 @@
-Pasted errors and potential fixes.
